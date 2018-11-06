@@ -1,5 +1,3 @@
-# XML Patching for compatibility
-
 ## Patching animals to spawn in Terra biomes
 Use the code-template below and create a new file in your mods `Patches` folder. Copy the inner patch operation for every animal you want to spawn in Terra biomes and fill the biome tags with commonalities, like `<SpikeMountains>0.15</SpikeMountains>`. Be sure to delete all empty biome-tag-lines you do not need from the template.
 
