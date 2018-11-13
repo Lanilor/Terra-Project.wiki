@@ -5,4 +5,4 @@ Maybe. If you have ideas or feedback, just let me know it and we'll see.
 Sure. Do a pull request here on GitHub or just send me your translated language files.
 
 #### Can you release [inser feature here] as a separate mod?
-No. This has 2 reasons: First, making and managing many small mods takes a lot extra work. Second, many features of Terra are tied together and cutting those is *a lot* of work, even more when making all those to be freely remixable.
+No. This has 2 reasons: First, making and managing many small mods takes a lot extra work. Second, many features of Terra are tied together and separating those is *a lot* of work, even more when making all those to be freely remixable.
