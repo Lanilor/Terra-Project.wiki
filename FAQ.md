@@ -6,3 +6,6 @@ Sure. Do a pull request here on GitHub or just send me your translated language 
 
 #### Can you release [insert feature here] as a separate mod?
 No. This has mainly 2 reasons: First, making and managing many small mods takes a lot extra work. Second, many features of Terra are tied together and separating those is *a lot* of work, even more when making all those to be freely remixable.
+
+#### Why are some textures bad or not fitting?
+I'm a programmer, not an artist. I did some of the textures, others were contributed from different artists and each have their own style. If you think there is a texture you can do better and want to contribute, feel free to contact me.
