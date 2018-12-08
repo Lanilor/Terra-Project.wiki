@@ -4,7 +4,7 @@ I will fill this wiki over time if there is demand.
 
 ### Topics:
 1. [Feature overview](https://github.com/Lanilor/Terra-Project/wiki/Feature-overview)
-2. [Content summaries](https://github.com/Lanilor/Terra-Project/wiki/Content-summaries)
+2. [Content lists](https://github.com/Lanilor/Terra-Project/wiki/Content-lists)
     * [New biomes](https://github.com/Lanilor/Terra-Project/wiki/New-biomes)
     * [Crop overview](https://github.com/Lanilor/Terra-Project/wiki/Crop-overview)
 3. [FAQ](https://github.com/Lanilor/Terra-Project/wiki/FAQ)
