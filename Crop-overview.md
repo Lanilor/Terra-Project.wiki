@@ -12,11 +12,12 @@ A basic crop which grows almost everywhere. If you don't know what to grow on yo
 #### Corn
 A slow growing crop wich medium demands and temperature requirements. A bit more risky to grow because of the long growing time, but yields a good amount of food and plant waste which can be used to produce fertilizer or silage.
 
-#### Buckwheat
+### Buckwheat
 A fast growing basic plant which is undemanding in soil conditions and grows well in relatively harsh climates.
 
-#### Millet
+### Millet
 A basic crop which doesn't need much fertility or water and can survive in hot temperatures.
+
 
 
 ## Greens
