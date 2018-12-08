@@ -18,6 +18,7 @@ A fast growing basic plant which is undemanding in soil conditions and grows wel
 #### Millet
 A basic crop which doesn't need much fertility or water and can survive in hot temperatures.
 
+
 ## Greens
 Greens are relatively easy to grow too and often a secondary food kind to give your colonists more food variety early.
 
