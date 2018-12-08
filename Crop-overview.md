@@ -12,14 +12,14 @@ A basic crop which grows almost everywhere. If you don't know what to grow on yo
 #### Corn
 A slow growing crop wich medium demands and temperature requirements. A bit more risky to grow because of the long growing time, but yields a good amount of food and plant waste which can be used to produce fertilizer or silage.
 
-### Buckwheat
+#### Buckwheat
 A fast growing basic plant which is undemanding in soil conditions and grows well in relatively harsh climates.
 
-### Millet
+#### Millet
 A basic crop which doesn't need much fertility or water and can survive in hot temperatures.
 
 
-
+***
 ## Greens
 Greens are relatively easy to grow too and often a secondary food kind to give your colonists more food variety early.
 
@@ -32,6 +32,7 @@ Greens are relatively easy to grow too and often a secondary food kind to give y
 #### Coastal kelp
 A water plant which grows in medium-deep saltwater. Sowingand harvesting is difficult but it doesn't need any care while growing and can be grown offshore which can save valuable land on small islands.
 
+
 ## Vegetables
 Vegetables are demanding plants and difficult and/or risky to grow. They are mostly advanced crops for later game to satisfy colonists food variety need at higher expectations.
 
@@ -40,6 +41,7 @@ Vegetables are demanding plants and difficult and/or risky to grow. They are mos
 #### Tomato
 
 #### Asparagus
+
 
 ## Fruits
 With the exception of strawberries, fruits grow on trees that need a long time to grow until the start to yield fruits. They are a long-time investment which can pay off later.
@@ -55,12 +57,14 @@ With the exception of strawberries, fruits grow on trees that need a long time t
 #### Mulberry tree
 While this tree yields less fruits, it can also be used for silk production.
 
+
 ## Mushrooms
 Mushrooms grow in dark places. They are inefficient but the only growable food source in cave biomes in the early game, so your replacement for basic crops in those biomes.
 
 #### Champignon
 
 #### Boletus
+
 
 ## Flowers
 Flowers are mostly beauty plants which look nice when they bloom, but some can also be planted as green manure or to control soil fertility.
@@ -89,6 +93,7 @@ Different kinds of succulents. They only have a low beauty value normally, but t
 #### Decorative Tree
 Not an actual flower but a nice looking little tree that can be planted indoor. It grows slow but doesn't need much caring.
 
+
 ## Production
 Plants which yield materials to produce useful stuff from.
 
@@ -101,6 +106,7 @@ Grow cotton to weave simple cloth from it for all kinds or uses.
 #### Devilstrand
 Grow fibre to weave devilstrand cloth. An advanced fibre to craft well-protecting apparel. Devilstrand gear is especially heat resistant.
 
+
 ## Drugs
 Drug plants. 'Nuff said.
 
@@ -108,11 +114,13 @@ Drug plants. 'Nuff said.
 #### Smokeleaf
 #### Psychoid
 
+
 ## Joy
 Crops which can be harvested to get joy-giving food.
 
 #### Cocoa
 A tree to get tasty chocolate. Trees need to grow for a long time at first and then produce fruits relatively quickly which can be harvested pretty often.
+
 
 ## Misc
 Anything else.
