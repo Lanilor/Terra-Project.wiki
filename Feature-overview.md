@@ -1,14 +1,14 @@
 Here you find more detailed information about the mods content and features.
 
 ### New biomes
-Many new biomes were added with unique map generators, including islands and caves.
-High: desert high plains
-Cold: cold deep bog, frozen lake
-Temperate: temperate meadow, spike mountains, deep temperate swamp, tidal flats
-Warm: deep tropical swamp, mangrove forest
-Warm arid: savanna, desert dunes, oasis
-Islands: archipelago, tidal islands, volcanic islands, tundra skerries, pack ice, atoll
-Caves: cave oasis, tunnelworld cave, cave entrance, infested mountains, desert danyon
+Many new biomes were added with unique map generators, including islands and caves.  
+**High:** desert high plains  
+**Cold:** cold deep bog, frozen lake  
+**Temperate:** temperate meadow, spike mountains, deep temperate swamp, tidal flats  
+**Warm:** deep tropical swamp, mangrove forest  
+**Warm arid:** savanna, desert dunes, oasis  
+**Islands:** archipelago, tidal islands, volcanic islands, tundra skerries, pack ice, atoll  
+**Caves:** cave oasis, tunnelworld cave, cave entrance, infested mountains, desert danyon
 
 ### Dynamic biomes (mixed biomes)
 Biomes are affected by climate and near other biomes. So a temperate forest next to arid shrubland will have less plants and a mix of temperate and arid plants while one next to a tropical forest has more plants and a mix of temperate and tropical vegetation. This also affects weather, animals, diseases and many other stats of a biome. You can see the detailed composition of a tile/map on the world map in the terrain tab.
