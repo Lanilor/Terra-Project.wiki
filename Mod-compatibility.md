@@ -64,4 +64,5 @@ Mods that add new animals work fine, but without a patch new animals won't spawn
 - CIWS_Plant
 - Flora
 
+(The order in a group is random and doesn't have any meaning.)
 (Let me know if you find more, I will see if it's possible/easy to patch it.)
