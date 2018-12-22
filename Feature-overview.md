@@ -78,3 +78,5 @@ Your colonists can collect mussels from beaches which spawn with the low tide.
 ### Silk production and looms
 Grow mulberry trees and place silkworm breeders next to them to start farming valuable silk. Silkworms from the breeder go to nearby mulberry plants to pupate to cocoons which can be collected and refined at the loom to create silk cloth. Silk is very comfortable to wear, even more in the heat and also quite durable. It can also be sold with a good price.
 Now cotton and devilstrand also yield raw plant material when harvested that needs to be spun to cloth at the loom.
+
+(Note that parts of this text are from an older feature preview and not yet reviewed/rewritten to the current state of the mod. There may be minor differences to the current mods content.)
