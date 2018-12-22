@@ -2,6 +2,10 @@ There are many incompatibilities to other mods, mainly because Terra is such a l
 
 Here you can get an overview of mods that are incompatible or may cause problems for various reasons. Note that this is a very extensive list. Some of these mods will cause game-breaking errors while others will only cause minor problems or problems in rare situations.
 
+Or course most mods works well that don't affect the same game systems. Like most furniture/weapon/apparel/animal/race/ui-mods. Mods that change terrain (floors are fine), plants, flood or biomes have a higher chance to cause problems.
+
+Mods that add new animals work fine, but without a patch new animals won't spawn in new biomes. This mod already includes patches for some of the common animal mods.
+
 #### Mods that are already integrated or in some form a feature of Terra
 - Single Plant Texture Patch
 - Simply More Bridges
@@ -61,7 +65,3 @@ Here you can get an overview of mods that are incompatible or may cause problems
 - Flora
 
 (Let me know if you find more, I will see if it's possible/easy to patch it.)
-
-Or course anything works well with it that does not affect the same game systems. Like most furniture/weapon/apparel/animal/race/ui-mods. Mods that change terrain (floors are fine), plants, flood or biomes have a higher chance to cause problems.
-
-Mods that add new animals work fine, but without a patch new animals won't spawn in new biomes. This mod already includes patches for some of the common animal mods.
