@@ -26,9 +26,9 @@ Of cource there are still some limitations on realism to make this run smooth on
 
 ### Tides and dynamic river water levels
 Water is dynamic (as the terrain is), so water levels can change over time. There are many different smaller factors that change water levels in general, but oceans and rivers are affacted by their own bigger system.
-**Oceans:**
+#### Oceans:
 Ocean water high is dependent on the tides. There is around 1 full tide each day. Depending on the biome, the water level and coastline can change a lot. Tidal flats and islands have the biggest change. Be especially careful when building near the cost on low land since there also can be storm surges.
-**Rivers:**
+#### Rivers:
 Most of the year rivers have a normal water level. There are seasons and events where the level can change drastically from almost drying out to flooding the whole area.
 
 ### Dynamic grass layer
@@ -37,7 +37,7 @@ There is natural grass growing on soil, a bit like the grass in Minecraft. It sp
 ### Natural terraforming
 The dynamic terrain allows terraforming in a natural way: Want to create a lake? Put water there. Want desert to be fertile? Use fertilizer and green manure plants to enrich sand to soil.
 There are various buildings, items and work types designed around this system. This is not "place the terrain you want from the floor menu and done". Terraforming is done by how it would be done normally. The focus hereby lies on changing soil properties (fertility, moisture, water level, grass layer). There is (currently) no way to change mountain to soil and there maybe will never for game design reasons.
-**Stuff you can do:**
+#### Stuff you can do:
 - Collect water from different sources (rain, lakes, soil moisture, groundwater)
 - Irrigate soil and growing zones
 - Fertilize soil with different kinds of fertilizer or green manure plants (later more about that)
@@ -50,17 +50,17 @@ Weather commonalities depend on the current season and biome. Spring and summer 
 
 ### Plant/farming system
 Plants have new properties like different moisture and temperature requirements and fertility and water consumption. To fill the resulting niches, more plants were added. Each tries to fit a specific purpose and has a valid use or unique advantage. So there are different plants that grow better in warm and dry or cold climate. Others have a long grow time but can be harvested many times once grown.
-**Green manure:**
+#### Green manure:
 Plants can be dig in the soil to increase ground fertility. Some plants can accumulate lots of nutrients while growing and will improve the soil by a lot when dug into the soil.
-**Bees and blossoms:**
+#### Bees and blossoms:
 You can place beehives near plants. Bees will collect pollen from plants and produce honey. Of course they prefer to collect pollen from nice blossoms and collect more from then than from other plants, so place then near your blooming crops and flower beets. Plants that have blossoms will also get an instant growth boost when a bee pollinates its blossom.
-**Intercropping:**
+#### Intercropping:
 Some plants like to grow next to other plants. IRL they protect each other from parasites or use nutrients more efficient. Here some plants get a small growth rate bonus or malus if they grow next to a plant they like or not. This system is meant as a minor bonus for player who want to invest more in detailed planning, but it is not needed to care about.
-**Plowing soil:**
+#### Plowing soil:
 You can toggle a setting on growing soils that colonist should plow the soil before sowing a plant. Young plants get a good boost on their growth rate on plown soil. After harvesting, the soil becomes normal again and needs to be replown again.
-**New groing zones:**
+#### New groing zones:
 There are various new groing zones to make farming earier. You can use seasonal growing zones to create crop rotation plans and mixed zones for easy intercropping.
-**Plant waste and recycling:**
+#### Plant waste and recycling:
 When researched, colonists can gather the remains of cut plants and crops as plant waste to recycle. Build compost heaps to compost plant waste to fresh compost fertilizer. As an alternative you can also ferment plant waste to silage to feed your animals with it.
 
 ### Food variety need
@@ -68,11 +68,11 @@ There is a new need "food variety" to encourage planting different kinds of food
 
 ### Fishing
 There are different ways to get food of the new food kind "seafoods".
-**Fish:**
+#### Fish:
 Place fishing spots and let your colonists fish. Catching rates depend on the water body, so don't you won't catch anything in a rain puddle.
-**Shrimps:**
+#### Shrimps:
 Build shrimps farms in the water to start farming shrimps. Shrimps grow over time in the farm and can be harvested from time to time. Be careful that the water level is always correct. Shrimps die from no water while too much floods the farm and part or the shrimps escape.
-**Mussels:**
+#### Mussels:
 Your colonists can collect mussels from beaches which spawn with the low tide.
 
 ### Silk production and looms
