@@ -28,6 +28,9 @@ A plant-choked, steamy swamp seething with parasites and pathogens. It is hard t
 #### Savanna
 A mildly dry region, but not dry enough to become an arid shrubland. The plains are covered with a thick grass layer. Bushes and trees are widely spaced to maintain an open canopy but enough to give this area a light foresty though. Despite the good abount of plants the soil is mostly dry and animals roam the area on the search for food and water.
 
+#### Desert Dunes
+Desert dunes are large seas of dunes formed by wind-blown sand. Some of these dunes were once a lake, formed by water and wind. The sand is too dry and soft for farming or drilling, there are no minerals to mine and almost no animal life.
+
 #### Oasis
 An oasis somewhere in the seemingly endless deserts. Plants grow around water spots and animals gather near them to drink and search for a shaded place.
 
@@ -50,7 +53,7 @@ A group of ice floes on the arctic ocean. There is not really much going on here
 An often ring-shaped coral island or group of islands that onces was a volcano which has eroded over time. The form can vary much, from one round island to many small that are connected via shallow banks. Mostly tropical plants and small animals live here to fit the environment.
 
 #### Cave oasis
-An underground cave system. Some geological activities a long time ago formed these huge cave cambers and tunnels deep under the surface where no light reaches. Now the chambers are partly filled with water which sustains an unique ecosystem of mushrooms and animals that are adaped to live deep under the surface.
+An underground cave system. Geological activities a long time ago formed these huge cave cambers and tunnels deep under the surface where no light reaches. Now the chambers are partly filled with water which sustains an unique ecosystem of mushrooms and animals that are adaped to live deep under the surface.
 
 #### Tunnelworld cave
 An underground cave system of many interconnected tunnels. These areas were mostly formed naturally due to plate tectonics or other geological activity. These tunnels are deep under a solid rock ceiling, so no sunlight will every reach here. Therefore plants are non-existent, instead various mushrooms inhabitate the caves, some of them even provide a little light for animals to live in this region.
