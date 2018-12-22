@@ -1,4 +1,4 @@
-There are many incompatibilities to other mods, mainly because Terra is such a large mod and does a few deep changes on some game systems of Rimworld.
+There are many incompatibilities to other mods, mainly because Terra is such a large mod and it does a few deep/impactful changes to some of Rimworlds game systems.
 
 Here you can get an overview of mods that are incompatible or may cause problems for various reasons. Note that this is a very extensive list. Some of these mods will cause game-breaking errors while others will only cause minor problems or problems in rare situations.
 
