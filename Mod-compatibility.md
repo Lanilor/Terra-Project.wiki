@@ -6,7 +6,7 @@ Or course most mods works well that don't affect the same game systems. Like mos
 
 Mods that add new animals work fine, but without a patch new animals won't spawn in new biomes. This mod already includes patches for some of the common animal mods.
 
-#### Mods that are already integrated or in some form a feature of Terra
+#### Mods which are already integrated or in some form a feature of Terra
 - Single Plant Texture Patch
 - Simply More Bridges
 - [RF] Advanced Bridges
@@ -23,7 +23,7 @@ Mods that add new animals work fine, but without a patch new animals won't spawn
 - [T] Expanded Cloth
 - Coal
 
-#### Mods that Terra is an alternative to
+#### Mods which Terra is an alternative to
 - Nature's Pretty Sweet
 - Advanced Biomes
 - [RF] FertileFields
@@ -38,22 +38,25 @@ Mods that add new animals work fine, but without a patch new animals won't spawn
 - VGP Vegetable Garden
 - VGP Garden Fabrics
 - VGP Garden Tools
-- VGP More Veggies
-- VGP Xtra Trees and Flowers
 - RimCuisine
 
-#### Mods that change the same systems and use desctructive or incompatible patches
+#### Mods which change the same systems and use desctructive or incompatible patches
 - [RF] Configurable Maps
 - [KV] Configurable Maps
 - Prison Labor
 
-#### Mods that don't work or don't work well for various reasons
+#### Mods which don't work or don't work well for various reasons
 - [SYR] HarvestYieldPatch
 - Real Fog Of War
 - Quarry
 - [RF] Fishing
 - [B19] Thanks For All The Fish
 - Impassable Chest-deep Water
+
+
+#### Mods which may run, but some features don't work, weird things happen, balancing is broken or the like
+- VGP More Veggies
+- VGP Xtra Trees and Flowers
 
 #### Uncategorized
 - [RF] Realistic Planets
