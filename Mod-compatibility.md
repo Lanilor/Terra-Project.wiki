@@ -45,6 +45,7 @@ Mods that add new animals work fine, but without a patch new animals won't spawn
 #### Mods that change the same systems and use desctructive or incompatible patches
 - [RF] Configurable Maps
 - [KV] Configurable Maps
+- Prison Labor
 
 #### Mods that don't work or don't work well for various reasons
 - [SYR] HarvestYieldPatch
