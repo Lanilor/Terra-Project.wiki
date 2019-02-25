@@ -6,12 +6,6 @@ Adding this would have made the ongoing simulations even more complex and cause 
 #### I have an idea, can you add it?
 Maybe. If you have ideas or feedback, just let me know it and we'll see.
 
-
-
-
-
-
-
 ### Development
 
 #### Can I translate Terra in my own language?
